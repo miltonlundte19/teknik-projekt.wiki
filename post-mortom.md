@@ -2,7 +2,8 @@
 ***
  Titel
  * Inledning
- Syftet med deta arbete var att göra 20-hour kursen på code.org så att man förstår grundlegande hur funktioner m.m fungerar. Man lär sej det med blokprogram. 
+ 
+Syftet med deta arbete var att göra 20-hour kursen på code.org så att man förstår grundlegande hur funktioner m.m fungerar. Man lär sej det med blokprogram. 
 Det jag har fördaterat ät att bli mer van med funktioner/repitebuls/if-statmens och att förstå det betre.
  * Bakgrund
 - Här beskriver du den teknik du har använt och motiverar detta.
