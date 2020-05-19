@@ -1,0 +1,1 @@
+har börjat på pawerpointen och nästan skrivit klart post mortum
