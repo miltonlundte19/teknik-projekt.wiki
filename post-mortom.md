@@ -2,10 +2,8 @@
 ***
  Titel
  * Inledning
-     - Här beskriver du kortfattat arbetets syfte/mål, arbetssätt, genomförande.
- syftet med deta arbete var att göra 20-hour kursen på code.org så att man förstår grundlegande hur funktioner m.m fungerar. Man lär sej det med blokprogram. 
-     - Vad är det för något du ska utveckla, berätta om din inspiration och ideer.
-att bli mer van med funktioner/repitebuls/if-statmens och att förstå det betre.
+ Syftet med deta arbete var att göra 20-hour kursen på code.org så att man förstår grundlegande hur funktioner m.m fungerar. Man lär sej det med blokprogram. 
+Det jag har fördaterat ät att bli mer van med funktioner/repitebuls/if-statmens och att förstå det betre.
  * Bakgrund
 - Här beskriver du den teknik du har använt och motiverar detta.
  ? (använt datorn och min hjärna) 
