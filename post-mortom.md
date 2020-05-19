@@ -21,5 +21,3 @@ har fåt träning på blokprogram och mer förstående om hur delarna fungerar
 vad man skule göra. hur man ska dokumentera det. hur man ska presentera det med presentaionen. vad man behöver göra för att få gordjent. fråga läraren för att förstå vad vi ska göra.
  * Sammanfattning
      - Här redovisar du dina slutsatser, erfarenheter och lärdomar. Reflektera över din produkt och dess/dina utvecklingsmöjligheter. Vad kan vidareutvecklas och finns det utrymme att bygga vidare på projektet.
-***
-***
