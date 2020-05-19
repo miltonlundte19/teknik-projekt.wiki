@@ -6,14 +6,14 @@
 Syftet med deta arbete var att göra 20-hour kursen på code.org så att man förstår grundlegande hur funktioner m.m fungerar. Man lär sej det med blokprogram. 
 Det jag har fördaterat ät att bli mer van med funktioner/repitebuls/if-statmens och att förstå det betre.
  * Bakgrund
-- Här beskriver du den teknik du har använt och motiverar detta.
+  - Här beskriver du den teknik du har använt och motiverar detta.
 
  ? (använt datorn och min hjärna) 
 
-     - Berätta om ditt planeringsarbete.
+     * - Berätta om ditt planeringsarbete.
 hade inte så myket ut av en planering (för jag förstår inte riktigt) och det är lite svårt att gåra en planering för kursen eftersom man vet inte hur myket man kommer att hina
 
-     - Redovisa din planering och dess delar.
+     * - Redovisa din planering och dess delar.
 
 ?  (göra kursen och dokumentera hur det har gått)
  * Positiva erfarenheter
